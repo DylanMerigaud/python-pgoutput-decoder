@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Streaming fixtures recaptured from PostgreSQL 14.25, 15.20, 16.16, 17.12 and 18.7: those minor
+  releases cut streamed transactions into chunks at different rows (and send fewer rows of an
+  aborted streamed transaction). The wire format is unchanged and 0.1.0 decodes both.
+
 ## 0.1.0 (2026-11-09)
 
 First release.
