@@ -64,7 +64,8 @@ jobs:
             "fresh/pg${{ matrix.postgres }}"
           python tools/compare_fixtures.py "fresh/pg${{ matrix.postgres }}" \
             "tests/fixtures/pg${{ matrix.postgres }}"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
+        if: always()
         with:
           name: fixtures-pg${{ matrix.postgres }}
           path: fresh/pg${{ matrix.postgres }}
